@@ -63,6 +63,3 @@ Start at 1280×720. The mesh, texture, and buffers are allocated once and reused
 - **Hands are not found:** light both hands evenly and keep their fingertips apart.
 - **Low FPS:** lower capture resolution; this is usually the dominant cost.
 
-## Future extension points
-
-The effect registry, shader uniforms, gesture state machine, and renderer are intentionally separated so installation-specific effects, LUT textures, particle transform feedback, or MIDI/OSC controls can be added without changing tracking.
