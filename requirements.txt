@@ -1,0 +1,10 @@
+opencv-python==4.10.0.84
+mediapipe==0.10.14
+moderngl==5.11.1
+glfw==2.7.0
+numpy==1.26.4
+scipy==1.13.1
+PyGLM==2.7.3
+Pillow==10.4.0
+noise==1.2.2
+imageio==2.35.1
